@@ -1,0 +1,23 @@
+{
+  "name": "jarvis-assistant-capacitor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Capacitor Android wrapper for the existing JARVIS frontend",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "android:prepare": "node scripts/prepare-web.mjs",
+    "android:sync": "npm run android:prepare && node scripts/prepare-android.mjs && cap sync android"
+  },
+  "dependencies": {
+    "@capacitor-community/speech-recognition": "8.0.0",
+    "@capacitor/android": "8.5.2",
+    "@capacitor/core": "8.5.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.5.2",
+    "esbuild": "0.28.2"
+  }
+}
